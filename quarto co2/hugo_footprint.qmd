@@ -1,0 +1,28 @@
+---
+title: Student profile and carbon footprint
+format: pdf
+bibliography: reference.bib
+
+---
+
+## Student's profile
+- Full name: Hugo Moulin
+- Date of birth: 07/12/2003
+- Section: Mechanical Engineering
+- Year: 1st year of master
+- Hobbies: a tiny bit of sport and a lot of beer drinking
+
+![Me during this summer while cooking a delicious fish](poisson.jpg){fig-align="center" width=50%}
+
+## carbon footprint
+
+I was able to calculate my carbon footprint thanks to the WWF website [@WWF]. 
+
+Here are my results:
+![My average footprint per year](Capture%20d'%C3%A9cran%202025-09-14%20212848.png){fig-align="center" width=50%}
+
+As we can see my average carbon footprint per year is approximately 5.97 ton of co^2 per year. We can see that it is low compare to the swiss average but I expect it to be actually higher as I couldn't answer to a lot of questions as I didn't know the answer.
+
+Another interesting statistic that was given to me was the fact that I use 1.37 planets, meaning that if everybody on earth had the same footprint as me, we would need 1.37 planet earth.
+
+## References
